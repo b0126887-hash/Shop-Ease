@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/font/lucide.css" />
+</head>
+<body>
+    <div id="header">
+        <div id="section1">
+          <div id="logo">
+            <p>S</p>
+          </div>
+          <div id="title" >
+          <span>Shopease</span>
+          </div>
+        </div>
+
+        <button id="menu_btn" onclick="toggleMenu()">
+             <i class="icon-menu"></i>
+        </button>
+
+        <div id="section2">
+           <div id="home">
+             <i class="icon-house"></i>
+            <a  class="same" href="index.html">Home</a>
+           </div>
+           <div id="shop">
+            <i class="icon-store"></i>
+            <a  class="same" href="index.html#Featured">Shop</a>
+           </div>
+           <div id="cart">
+            <i class="icon-shopping-cart"></i>
+            <span id="cart_count">0</span>
+            <a  class="same" href="cart.html">Cart</a>
+           </div>
+           <div id="login">
+             <i class="icon-user"></i>
+            <a  class="same" href="">Login</a>
+           </div>
+        </div>
+    </div>
+ <script src="navbar.js"></script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.title{
+text-decoration: none;
+font-size: 18px ;
+color: black;
+padding-top: 10px;
+padding-left: 10px;
+background:#DDF2E9 ;
+}
+#heading h2{
+padding-top: 10px;
+padding-left: 20px;
+background:#DDF2E9 ;
+}
+#card1{
+    width: 60%;
+    height: 70%;
+    border: 2px #D8EDE4 solid;
+    background-color: #ffffff;
+    border-radius: 5px;
+    padding: 20px 20px 20px 20px;
+    margin-left: 40px;
+}
+#sub_card{
+    display: flex;
+    border: 2px solid #DDF2E9;
+    margin-bottom: 10px;
+}
+#picture{
+    height: 80px;
+    width: 80px;
+    background: #D8EDE4;
+    border-radius: 5px;
+    margin: 10px 0px 10px 10px;
+}
+#picture img{
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+#product{
+    margin-top: 10px;
+    margin-left: 10px;
+}
+#price{
+    display: flex;
+    margin-top: 5px;
+}
+#price strong{
+    color: #059669;
+    font-size: 20px;
+    margin-left: 10px;
+}
+#del{
+    background:#F97316;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 5px 5px 5px;
+    font-weight: bolder;
+    cursor: pointer;
+    margin-left: 380px;
+}
+#qty_box{
+    display: flex;
+    margin-left: 10px;
+}
+#qty_box span{
+    font-size: 18px;
+    margin-top: 3px;
+}
+#qty{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #059669;
+    border-radius: 5px;
+    width: 100px;
+    margin-left: 5px;
+}
+#minus, #plus,#qty_input{
+    border: none;
+    background: #ffffff;
+}
+#minus, #plus{
+    cursor: pointer;
+    padding: 3px 3px 3px 3px;
+}
+#qty_input{
+    text-align: center;
+    width: 60px;
+    padding: 3px 3px 3px 3px;
+}
+#qty_input::-webkit-outer-spin-button,
+#qty_input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+}
+#container{
+    background:#DDF2E9 ;
+    display: flex;
+    padding-top: 20px ;
+    padding-bottom: 20px;  
+}
+#card2{
+    width: 30%;
+    height: 90%;
+    border: 2px #D8EDE4 solid;
+    background-color: #ffffff;
+    border-radius: 5px;
+    padding: 20px 20px 20px 20px;
+    margin-left: 30px;
+    margin-right: 130px;
+}
+#summary_price{
+    display: flex;
+    margin-top: 10px;
+}
+#p_txt,#d_txt {
+    font-size: 18px;
+}
+#p_num{
+    font-size: 17px;
+    font-weight: bolder;
+    color: #059669;
+    margin-left: 170px;
+}
+#summary_delivery{
+    display: flex;
+    margin-top: 10px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid  #059669 ;
+}
+#d_num{
+    font-size: 17px;
+    font-weight: bolder;
+    color: #059669;
+    margin-left: 105px;
+}
+#summary_total{
+    display: flex;
+    margin-top: 10px;
+}
+#t_txt{
+    font-size: 20px;
+    font-weight: bolder;
+}
+#t_num{
+    font-size: 19px;
+    font-weight: bolder;
+    color: #059669;
+    margin-left: 100px;
+}
+#check{
+    width: 90%;
+    background-color: #059669;
+    color: #ffffff;
+    border: 2px #059669 solid;
+    cursor: pointer;
+    font-weight: bolder;
+    font-size: 16px;
+    border-radius: 5px;
+    padding: 10px 10px 10px 10px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+#clear{
+    width: 90%;
+    cursor: pointer;
+    font-weight: bolder;
+    font-size: 16px;
+    border-radius: 5px;
+    padding: 10px 10px 10px 10px;
+    margin-left: 20px;
+    margin-top: 15px;
+    border: 2px #059669 solid;
+    background-color: #ffffff;
+    color: #059669;
+}
+
+@media (max-width:600px){
+
+    #container{ 
+    flex-direction: column; 
+    }
+    #card1{
+    width: 90%;
+    height: 70%;
+    border: 2px #D8EDE4 solid;
+    background-color: #ffffff;
+    border-radius: 5px;
+    padding: 20px 20px 20px 20px;
+    margin-left: 20px;
+    }
+    #card2{
+    width: 90%;
+    height: 90%;
+    border: 2px #D8EDE4 solid;
+    background-color: #ffffff;
+    border-radius: 5px;
+    padding: 20px 20px 20px 20px;
+    margin-left: 20px;
+    margin-right: 130px;
+    }
+
+    #p_num{
+    font-size: 17px;
+    font-weight: bolder;
+    color: #059669;
+    margin-left: 120px;
+    }
+
+    #d_num{
+    font-size: 17px;
+    font-weight: bolder;
+    color: #059669;
+    margin-left: 70px;
+    }
+
+    #t_num{
+    font-size: 19px;
+    font-weight: bolder;
+    color: #059669;
+    margin-left: 60px;
+    }
+
+    #del{
+    background:#F97316;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 5px 5px 5px;
+    font-weight: bolder;
+    cursor: pointer;
+    margin-left: 30px;
+    }
+
+    #qty_box{
+    margin-top: 7px;
+    }
+
+}
+

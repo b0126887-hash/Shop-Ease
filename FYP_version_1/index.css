@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    overflow-x: hidden;      
+    width: 100%;
+    background:#E3EEE9 ;
+}
+
+#desktop_video{
+ display: block;
+ width: 100%;
+ height:auto;
+ object-fit: contain;
+}
+#mobile_video{
+    display: none;
+}
+#Hero_section{
+    position: relative;
+}
+#Hero_content{
+    position: absolute;
+    top: 70px;
+    left: 80px;
+}
+#Hero_content h1{
+    color: #FFFFFF;
+    margin: 10px 0px 5px 0px;
+}
+#Hero_content p{
+    color: #FFFFFF;
+    margin: 0px 0px 20px 0px;
+}
+#btn1 {
+    background-color: #F97316;
+    color: #FFFFFF;
+    border-radius: 10px;
+    height: 20px;
+    width: 130px;
+    border: none;
+}
+#btn2 {
+    background-color: #F97316;
+    color: #FFFFFF;
+    border-radius: 20px;
+    font-weight: bolder;
+    height: 40px;
+    width: 130px;
+    border: none;
+    cursor: pointer;         
+}
+@media (max-width:600px) {
+    
+    #Hero_content h1{
+      font-size: 25px;
+    }
+    #desktop_video{
+        display: none;
+    }
+    #mobile_video{
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+    #Hero_content{
+        top: 62%;                      
+        left: 25px;
+        right: 25px;
+    }
+    
+}
+
+#Product_Container h1{
+padding: 10px 0px 0px 40px;
+font-size: 35px;
+
+}
+#Section_1,#Section_2  {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+#Section_2{
+    margin-bottom: 50px;
+}
+#Card1,#Card2,#Card3{
+    width: 350px;                    
+    background-color: #FFFFFF;
+    border: 1.5px solid #9ce7c6;
+    border-radius: 12px;
+    padding-bottom: 12px
+}
+#Card1_img,#Card2_img,#Card3_img{
+    height: 200px;
+    object-fit: contain;
+    background-color: #DDF2E9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px 15px 15px 15px;
+    border-radius: 12px;
+}
+#Card1_img img,#Card2_img img, #Card3_img img {
+    height:200px ;
+    width: 250px;
+    object-fit: contain;
+    cursor: pointer;
+}
+#Card1 h3,#Card2 h3,#Card3 h3{
+    padding-left: 15px;   
+}
+#Rating {
+    padding-left: 15px;         
+}
+#Stars {
+    color:#F59E0B;
+}
+#Price_section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 125px;
+}
+#Price strong {
+    color: c;
+    font-size: 16px;
+}
+#Price del {
+    color: #999;
+    font-size: 12px;
+}
+#Card_btn {
+    background: #059669;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#Card_btn:hover {
+    background: #047857;
+}
+@media (max-width:600px){
+
+ #Product_Container h1{
+    padding: 15px 0px 0px 25px;
+    font-size: 30px;
+ }
+ #Section_1,#Section_2  {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+#Card1,#Card2,#Card3{
+     width:370px ;
+     border: 3px solid #E3EEE9;
+}   
+}
