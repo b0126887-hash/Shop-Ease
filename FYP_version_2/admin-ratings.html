@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase | Ratings Management</title>
+  <link rel="stylesheet" href="admin-ratings.css">
+</head>
+<body class="rt-body">
+
+  <div class="rt-layout">
+
+    <!-- ============ SIDEBAR ============ -->
+    <aside class="rt-sidebar">
+
+      <div class="rt-brand">
+        <span class="rt-logo">S</span>
+        <div>
+          <strong>ShopEase</strong>
+          <small>Admin Panel</small>
+        </div>
+      </div>
+
+      <nav class="rt-nav">
+        <a href="admin-dashboard.html"><i></i>Dashboard</a>
+        <a href="admin-orders.html"><i></i>Orders</a>
+        <a href="admin-products.html"><i></i>Products</a>
+        <a href="admin-customers.html"><i></i>Customers</a>
+        <a href="admin-ratings.html" class="active"><i></i>Ratings &amp; Reviews</a>
+        <a href="admin-payments.html"><i></i>Payments</a>
+        <a href="admin-settings.html"><i></i>Settings</a>
+      </nav>
+
+      <div class="rt-admin">
+        <span class="rt-avatar">A</span>
+        <div>
+          <strong>Admin</strong>
+          <small>admin@shopease.pk</small>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- ============ MAIN AREA ============ -->
+    <main class="rt-main">
+
+      <!-- Top bar -->
+      <header class="rt-top">
+        <div>
+          <h1>Ratings Management</h1>
+          <p>Moderate customer ratings and reviews</p>
+        </div>
+        <div class="rt-top-right">
+          <input type="text" id="search" class="rt-search" placeholder="Search...">
+          <span class="rt-avatar rt-avatar-big">A</span>
+        </div>
+      </header>
+
+      <!-- Summary cards -->
+      <section class="rt-summary">
+
+        <div class="rt-card rt-score">
+          <div class="rt-score-left">
+            <div class="rt-score-number">4.6</div>
+            <div class="rt-stars">★★★★★</div>
+            <small>1,284 reviews</small>
+          </div>
+          <div class="rt-bars">
+            <div class="rt-bar-row"><span>5 ★</span><div class="rt-bar"><div style="width:100%"></div></div><b>812</b></div>
+            <div class="rt-bar-row"><span>4 ★</span><div class="rt-bar"><div style="width:37%"></div></div><b>301</b></div>
+            <div class="rt-bar-row"><span>3 ★</span><div class="rt-bar"><div style="width:12%"></div></div><b>96</b></div>
+            <div class="rt-bar-row"><span>2 ★</span><div class="rt-bar"><div style="width:5%"></div></div><b>44</b></div>
+            <div class="rt-bar-row"><span>1 ★</span><div class="rt-bar"><div style="width:4%"></div></div><b>31</b></div>
+          </div>
+        </div>
+
+        <div class="rt-card rt-stat">
+          <small>Total Reviews</small>
+          <div class="rt-stat-number">1,284</div>
+          <span class="rt-green">+48 this week</span>
+        </div>
+
+        <div class="rt-card rt-stat">
+          <small>Pending</small>
+          <div class="rt-stat-number">23</div>
+          <span class="rt-orange">Needs approval</span>
+        </div>
+
+        <div class="rt-card rt-stat">
+          <small>Hidden</small>
+          <div class="rt-stat-number">7</div>
+          <span class="rt-red">Flagged / spam</span>
+        </div>
+
+      </section>
+
+      <!-- Reviews table -->
+      <section class="rt-card rt-reviews">
+
+        <div class="rt-reviews-top">
+          <h2>All Reviews</h2>
+
+          <div class="rt-filters">
+            <button class="rt-pill active" data-status="All">All</button>
+            <button class="rt-pill" data-status="Pending">Pending</button>
+            <button class="rt-pill" data-status="Approved">Approved</button>
+            <button class="rt-pill" data-status="Hidden">Hidden</button>
+
+            <select id="rating-filter" class="rt-select">
+              <option value="All">Rating: All</option>
+              <option value="5">5 stars</option>
+              <option value="4">4 stars</option>
+              <option value="3">3 stars</option>
+              <option value="2">2 stars</option>
+              <option value="1">1 star</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="rt-table-wrap">
+          <table class="rt-table">
+            <thead>
+              <tr>
+                <th>CUSTOMER</th>
+                <th>PRODUCT</th>
+                <th>RATING</th>
+                <th>REVIEW</th>
+                <th>STATUS</th>
+                <th>ACTIONS</th>
+              </tr>
+            </thead>
+            <tbody id="reviews-body"></tbody>
+          </table>
+        </div>
+
+        <div class="rt-table-bottom">
+          <small>Actions: <b class="rt-green">green</b> = Approve | <b>grey</b> = Hide | <b class="rt-red">red</b> = Delete</small>
+          <div class="rt-pages">
+            <button>&lt;</button>
+            <button class="active">1</button>
+            <button>2</button>
+            <button>3</button>
+            <button>&gt;</button>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+  </div>
+
+  <script src="admin-ratings.js"></script>
+</body>
+</html>

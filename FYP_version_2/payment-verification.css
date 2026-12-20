@@ -1,0 +1,243 @@
+:root {
+    --primary: #059669;
+    --accent: #F97316;
+    --bg: #F3FAF7;
+    --card: #FFFFFF;
+    --text: #0F2A22;
+    --footer: #022C22;
+    --muted: #64756D;
+    --light-green: #D1FAE5;
+}
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding: 30px 15px;
+}
+
+/* Main Container */
+.verification-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* Header */
+.page-header {
+    text-align: center;
+}
+
+.page-header h1 {
+    color: var(--primary);
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.page-header h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Progress Steps */
+.progress {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    background: var(--card);
+    padding: 20px;
+    border-radius: 12px;
+    margin: 30px 0;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.step {
+    flex: 1;
+    text-align: center;
+    color: #89958F;
+}
+
+.step span {
+    display: inline-flex;
+    width: 35px;
+    height: 35px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #E5EFEA;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.step p {
+    font-size: 13px;
+}
+
+.step.completed span,
+.step.active span {
+    background: var(--primary);
+    color: var(--card);
+}
+
+.step.completed,
+.step.active {
+    color: #047857;
+    font-weight: bold;
+}
+
+/* Verification Card */
+.verification-card {
+    background: var(--card);
+    max-width: 550px;
+    margin: auto;
+    padding: 35px;
+    text-align: center;
+    border-radius: 15px;
+    border: 1px solid #DDEBE5;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+/* Payment Icon */
+.payment-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--light-green);
+    color: var(--primary);
+    border-radius: 50%;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.verification-card h3 {
+    color: var(--primary);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.description {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Payment Amount */
+.amount-box {
+    background: var(--bg);
+    border: 1px solid var(--light-green);
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 10px;
+}
+
+.amount-box p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.amount-box h2 {
+    color: var(--primary);
+    font-size: 30px;
+}
+
+/* Timer */
+.timer {
+    background: var(--bg);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.timer h2 {
+    color: var(--primary);
+    font-size: 36px;
+    margin-bottom: 7px;
+}
+
+.timer p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* Status Message */
+.status-box {
+    background: #ECFDF5;
+    padding: 13px;
+    border-radius: 7px;
+    margin-bottom: 20px;
+}
+
+#message {
+    color: #047857;
+    font-size: 14px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    background: var(--primary);
+    color: var(--card);
+    border: none;
+    padding: 14px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #047857;
+}
+
+/* Note */
+.note {
+    margin-top: 18px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #89958F;
+}
+
+/* Footer */
+.footer-text {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 12px;
+    color: #89958F;
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+
+    .progress {
+        padding: 15px 8px;
+        gap: 5px;
+    }
+
+    .step p {
+        font-size: 10px;
+    }
+
+    .verification-card {
+        padding: 22px;
+    }
+
+    .page-header h2 {
+        font-size: 21px;
+    }
+}

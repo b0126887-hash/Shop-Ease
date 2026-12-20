@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase - Checkout</title>
+
+    <link rel="stylesheet" href="checkout.css">
+</head>
+
+<body>
+
+    <div class="checkout-container">
+
+        <!-- Page Heading -->
+        <div class="page-heading">
+            <h1>ShopEase</h1>
+            <h2>Checkout</h2>
+            <p>Complete your order by entering delivery details.</p>
+        </div>
+
+        <!-- Progress Steps -->
+        <div class="steps">
+            <div class="step completed">1. Cart</div>
+            <div class="step active">2. Checkout</div>
+            <div class="step">3. Payment</div>
+        </div>
+
+        <!-- Delivery Information -->
+        <div class="checkout-form">
+
+            <h3>Delivery Information</h3>
+            <p class="section-text">Enter your details for delivery.</p>
+
+            <form id="checkoutForm">
+
+                <label>Full Name</label>
+                <input type="text" id="name"
+                    placeholder="Enter your full name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="email"
+                    placeholder="Enter your email" required>
+
+                <label>Phone Number</label>
+                <input type="tel" id="phone"
+                    placeholder="03XXXXXXXXX"
+                    pattern="03[0-9]{9}" required>
+
+                <label>Complete Address</label>
+                <textarea id="address"
+                    placeholder="Enter your complete address"
+                    required></textarea>
+
+                <label>City</label>
+                <input type="text" id="city"
+                    placeholder="Enter your city" required>
+
+                <label>Postal Code</label>
+                <input type="text" id="postal"
+                    placeholder="Enter postal code" required>
+
+                <button type="submit">
+                    Continue to Payment
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- Order Summary -->
+        <div class="order-summary">
+
+            <h3>Order Summary</h3>
+            <p class="section-text">Review your selected products.</p>
+
+            <div id="productDetails"></div>
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="productPrice">Rs. 0</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Delivery Charges</span>
+                <span>Rs. 300</span>
+            </div>
+
+            <hr>
+
+            <div class="summary-row total">
+                <span>Total Amount</span>
+                <span id="totalAmount">Rs. 0</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Advance Payment</span>
+                <span>Rs. 300</span>
+            </div>
+
+            <div class="cod-box">
+                <span>Remaining COD</span>
+                <strong id="remainingCOD">Rs. 0</strong>
+            </div>
+
+            <p class="note">
+                Pay Rs. 300 in advance and the remaining amount
+                at the time of delivery.
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="cart.js"></script>
+    <script src="checkout.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase - Payment Verification</title>
+
+    <link rel="stylesheet" href="payment-verification.css">
+</head>
+
+<body>
+
+    <div class="verification-container">
+
+        <!-- Header -->
+        <div class="page-header">
+            <h1>ShopEase</h1>
+            <h2>Payment Verification</h2>
+            <p>Complete your advance payment to confirm your order.</p>
+        </div>
+
+        <!-- Progress Steps -->
+        <div class="progress">
+
+            <div class="step completed">
+                <span>✓</span>
+                <p>Delivery Details</p>
+            </div>
+
+            <div class="step active">
+                <span>2</span>
+                <p>Advance Payment</p>
+            </div>
+
+            <div class="step">
+                <span>3</span>
+                <p>Order Placed</p>
+            </div>
+
+        </div>
+
+        <!-- Verification Card -->
+        <div class="verification-card">
+
+            <div class="payment-icon">Rs.</div>
+
+            <h3>Waiting for Payment Verification</h3>
+
+            <p class="description">
+                Please complete your advance payment to confirm your order.
+            </p>
+
+            <!-- Payment Amount -->
+            <div class="amount-box">
+                <p>Advance Payment Amount</p>
+                <h2>Rs. 300</h2>
+            </div>
+
+            <!-- Timer -->
+            <div class="timer">
+                <h2 id="timer">05:00</h2>
+                <p>Time Remaining</p>
+            </div>
+
+            <!-- Status -->
+            <div class="status-box">
+                <p id="message">
+                    Your payment is being verified.
+                </p>
+            </div>
+
+            <button id="checkPayment">
+                Pay Rs. 300
+            </button>
+
+            <p class="note">
+                Please do not refresh or close this page during verification.
+            </p>
+
+        </div>
+
+        <p class="footer-text">
+            © 2026 ShopEase. All Rights Reserved.
+        </p>
+
+    </div>
+
+    <script src="payment-verification.js"></script>
+
+</body>
+</html>

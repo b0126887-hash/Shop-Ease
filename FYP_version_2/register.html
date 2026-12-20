@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase Register</title>
+
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+    <div class="register-container">
+
+        <div class="register-card">
+
+            <h1>ShopEase</h1>
+            <h2>Create Account</h2>
+            <p>Register your account</p>
+
+            <form id="registerForm">
+
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname"
+                    placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                    placeholder="Enter email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone"
+                    placeholder="Enter phone number" required>
+
+                <label for="password">Password</label>
+
+                <div class="password-box">
+                    <input type="password" id="password"
+                        placeholder="Enter password" required>
+
+                    <button type="button"
+                        onclick="showPassword('password', this)">
+                        Show
+                    </button>
+                </div>
+
+                <label for="confirmPassword">Confirm Password</label>
+
+                <div class="password-box">
+                    <input type="password" id="confirmPassword"
+                        placeholder="Confirm password" required>
+
+                    <button type="button"
+                        onclick="showPassword('confirmPassword', this)">
+                        Show
+                    </button>
+                </div>
+
+                <button type="submit" class="register-btn">
+                    Register
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+
+            <p class="login-link">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+            <a href="index.html" class="home-link">
+                Back to Home
+            </a>
+
+        </div>
+
+    </div>
+
+    <script src="register.js"></script>
+
+</body>
+</html>

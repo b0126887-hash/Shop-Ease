@@ -1,0 +1,282 @@
+
+/* Emerald Fresh Theme */
+:root {
+    --primary: #059669;
+    --accent: #F97316;
+    --bg: #F3FAF7;
+    --card: #FFFFFF;
+    --text: #0F2A22;
+    --footer: #022C22;
+}
+
+/* Universal CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* Hero Section */
+#Hero_section {
+    position: relative;
+    width: 100%;
+    background: var(--primary);
+}
+
+#desktop_video {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+#mobile_video {
+    display: none;
+}
+
+/* Hero Content */
+#Hero_content {
+    position: absolute;
+    top: 70px;
+    left: 80px;
+    max-width: 550px;
+}
+
+#Hero_content h1 {
+    color: var(--card);
+    margin: 10px 0 5px;
+    font-size: 36px;
+}
+
+#Hero_content p {
+    color: var(--card);
+    margin: 0 0 20px;
+    font-size: 16px;
+}
+
+/* Sale Label */
+#btn1 {
+    background-color: var(--accent);
+    color: var(--card);
+    border-radius: 10px;
+    height: 25px;
+    width: 145px;
+    border: none;
+    font-weight: bold;
+    cursor: default;
+}
+
+/* Discount Badge */
+#discount_badge {
+    display: block;
+    background: var(--card);
+    color: var(--primary);
+    border: none;
+    border-radius: 50px;
+    padding: 8px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Shop Now Button */
+#btn2 {
+    background-color: var(--accent);
+    color: var(--card);
+    border-radius: 20px;
+    font-weight: bold;
+    height: 40px;
+    width: 130px;
+    border: none;
+    cursor: pointer;
+}
+
+#btn2:hover {
+    background-color: var(--primary);
+}
+
+/* Featured Products */
+#Product_Container {
+    background: var(--bg);
+    padding-bottom: 30px;
+}
+
+#Product_Container h1 {
+    padding: 20px 0 0 40px;
+    font-size: 35px;
+    color: var(--text);
+}
+
+/* Product Sections */
+#Section_1,
+#Section_2 {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    margin: 20px 15px;
+}
+
+#Section_2 {
+    margin-bottom: 50px;
+}
+
+/* Product Cards */
+#Card1,
+#Card2,
+#Card3 {
+    width: 350px;
+    background-color: var(--card);
+    border: 1.5px solid var(--primary);
+    border-radius: 12px;
+    padding-bottom: 12px;
+}
+
+/* Product Images */
+#Card1_img,
+#Card2_img,
+#Card3_img {
+    height: 200px;
+    object-fit: contain;
+    background-color: var(--bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px;
+    border-radius: 12px;
+}
+
+#Card1_img img,
+#Card2_img img,
+#Card3_img img {
+    height: 200px;
+    width: 250px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+/* Product Names */
+#Card1 h3,
+#Card2 h3,
+#Card3 h3 {
+    padding-left: 15px;
+    color: var(--text);
+}
+
+/* Rating */
+#Rating {
+    padding-left: 15px;
+}
+
+#Stars {
+    color: #F59E0B;
+}
+
+/* Price Section */
+#Price_section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+}
+
+#Price strong {
+    color: var(--text);
+    font-size: 16px;
+}
+
+#Price del {
+    color: #999999;
+    font-size: 12px;
+}
+
+/* Buy Now Button */
+#Card_btn {
+    background: var(--primary);
+    color: var(--card);
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#Card_btn:hover {
+    background: var(--footer);
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    #desktop_video {
+        display: none;
+    }
+
+    #mobile_video {
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    #Hero_content {
+        top: 62%;
+        left: 25px;
+        right: 25px;
+    }
+
+    #Hero_content h1 {
+        font-size: 25px;
+    }
+
+    #Hero_content p {
+        font-size: 13px;
+        margin-bottom: 12px;
+    }
+
+    #btn1 {
+        font-size: 11px;
+    }
+
+    #discount_badge {
+        padding: 6px 12px;
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+
+    #btn2 {
+        height: 35px;
+        width: 115px;
+    }
+
+    #Product_Container h1 {
+        padding: 15px 0 0 25px;
+        font-size: 30px;
+    }
+
+    #Section_1,
+    #Section_2 {
+       flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    #Card1,
+    #Card2,
+    #Card3 {
+        width: min(370px, 92%);
+        border: 2px solid var(--primary);
+    }
+}

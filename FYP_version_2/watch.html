@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail page</title>
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+    <div id="navbar"></div>
+    <div class="title">
+    <span> <a class="title" href="index.html">Home</a> /  Smart Watch</a> </span>
+    </div>
+
+    <div id="Container">
+        <div id="pictures">
+            <div id="main_picture">
+              <img src="Watch_1.webp" alt="Smart Watch">
+            </div>
+            <div id="Sub_picture">
+                <div id="pictures_1">
+                    <img src="Watch_1.webp" alt="Smart Watch" onclick="show(this)">
+                </div>
+                <div id="pictures_2">
+                    <img src="Watch_2.webp" alt="Smart Watch" onclick="show(this)">
+                </div>
+                <div id="pictures_3">
+                    <img src="Watch_3.webp" alt="Smart Watch" onclick="show(this)">
+                </div>
+            </div>
+        </div>
+
+        <div id="detail">
+            <h1> Smart Watch</h1>
+                <div id="Rating">
+                    <span id="Stars">★★★★★☆ </span>
+                    <span id="num">6.4 (Ratings)</span>
+                    <button id="btn1">In Stock</button>
+                </div>
+                <div id="Price">
+                    <strong>Rs. 6,000</strong>
+                    <del>Rs.8,500</del>
+                    <button id="btn2">20% OFF </button>
+                </div>
+    
+                    <p id="des">Premium smart watch with a high-resolution touchscreen display, 
+                        advanced health tracking, long-lasting battery life. 
+                        Includes multiple sports modes and comfortable adjustable strap.
+                    </p>
+
+                <div id="Box">
+                 <span id="qty_title">Quantity: </span>
+                 <div id="quantity">
+                    <button id="minus" onclick="minus()">-</button>
+                    <input type="number"  value="1" id="qty">
+                    <button id="plus" onclick="plus()" >+</button>
+                 </div>
+                </div>
+                 <div id="buttons">
+                    <button id="cart_btn" data-id="watch">Add to cart</button>
+                    <button id="buy">Buy Now</button>
+                 </div>
+                 <div id="card">
+                    <p><span class="tick">✓</span> Free delivery on orders above Rs. 5,000</p>
+                    <p><span class="tick">✓</span> 7-day easy returns & exchange</p>
+                    <p><span class="tick">✓</span> Secure payment via Safepay</p>
+                 </div>
+        </div>
+
+    </div>
+
+    <div id="footer"></div>
+
+    <script src="cart.js"></script>
+    <script src="product.js"></script>
+    <script src="navbar.js"></script>
+    <script src="footer.js"></script>
+
+</body>
+</html>
+
+

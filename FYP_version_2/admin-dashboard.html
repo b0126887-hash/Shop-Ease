@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase | Admin Dashboard</title>
+  <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+<body class="db-body">
+
+  <div class="db-layout">
+
+    <!-- ============ SIDEBAR ============ -->
+    <aside class="db-sidebar">
+
+      <div class="db-brand">
+        <span class="db-logo">S</span>
+        <div>
+          <strong>ShopEase</strong>
+          <small>Admin Panel</small>
+        </div>
+      </div>
+
+      <nav class="db-nav">
+        <a href="admin-dashboard.html" class="active"><i></i>Dashboard</a>
+        <a href="admin-orders.html"><i></i>Orders</a>
+        <a href="admin-products.html"><i></i>Products</a>
+        <a href="admin-customers.html"><i></i>Customers</a>
+        <a href="admin-ratings.html"><i></i>Ratings &amp; Reviews</a>
+        <a href="admin-payments.html"><i></i>Payments</a>
+        <a href="admin-settings.html"><i></i>Settings</a>
+      </nav>
+
+      <div class="db-admin">
+        <span class="db-avatar">A</span>
+        <div>
+          <strong>Admin</strong>
+          <small>admin@shopease.pk</small>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- ============ MAIN AREA ============ -->
+    <main class="db-main">
+
+      <!-- Top bar -->
+      <header class="db-top">
+        <div>
+          <h1>Dashboard</h1>
+          <p>Overview of orders, advance payments and customer risk</p>
+        </div>
+        <div class="db-top-right">
+          <input type="text" class="db-search" placeholder="Search...">
+          <span class="db-avatar db-avatar-big">A</span>
+        </div>
+      </header>
+
+      <!-- Summary cards -->
+      <section class="db-summary">
+        <div class="db-card db-stat">
+          <small>Total Orders</small>
+          <div class="db-stat-number">1,042</div>
+          <span class="db-green">+12% this month</span>
+        </div>
+        <div class="db-card db-stat">
+          <small>Revenue</small>
+          <div class="db-stat-number">Rs. 4.8M</div>
+          <span class="db-green">+8% this month</span>
+        </div>
+        <div class="db-card db-stat">
+          <small>Advance Collected</small>
+          <div class="db-stat-number">Rs. 312,600</div>
+          <span class="db-green">Rs. 300 per order</span>
+        </div>
+        <div class="db-card db-stat">
+          <small>Failed / Refused</small>
+          <div class="db-stat-number">66</div>
+          <span class="db-red">6.3% of all orders</span>
+        </div>
+      </section>
+
+      <!-- Recent orders + status -->
+      <section class="db-row">
+
+        <div class="db-card db-panel">
+          <div class="db-panel-top">
+            <h2>Recent Orders</h2>
+            <a href="admin-orders.html" class="db-link">View all</a>
+          </div>
+          <div class="db-table-wrap">
+            <table class="db-table">
+              <thead>
+                <tr>
+                  <th>ORDER ID</th>
+                  <th>CUSTOMER</th>
+                  <th>TOTAL</th>
+                  <th>PAYMENT</th>
+                  <th>STATUS</th>
+                </tr>
+              </thead>
+              <tbody id="recent-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="db-card db-panel">
+          <div class="db-panel-top">
+            <h2>Orders by Status</h2>
+          </div>
+          <div id="status-list"></div>
+        </div>
+
+      </section>
+
+      <!-- Customer risk -->
+      <section class="db-card db-panel">
+        <div class="db-panel-top">
+          <h2>Customer Risk Watch</h2>
+          <a href="admin-customers.html" class="db-link">View customers</a>
+        </div>
+        <div class="db-table-wrap">
+          <table class="db-table">
+            <thead>
+              <tr>
+                <th>CUSTOMER</th>
+                <th>DELIVERED</th>
+                <th>CANCELLED</th>
+                <th>REFUSED</th>
+                <th>RISK</th>
+              </tr>
+            </thead>
+            <tbody id="risk-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="admin-dashboard.js"></script>
+</body>
+</html>

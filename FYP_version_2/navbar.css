@@ -1,0 +1,148 @@
+
+/* Emerald Fresh Theme */
+:root {
+    --primary: #059669;
+    --accent: #F97316;
+    --bg: #F3FAF7;
+    --card: #FFFFFF;
+    --text: #0F2A22;
+    --footer: #022C22;
+}
+
+/* Navbar Header */
+#navbar #header {
+    width: 100%;
+    min-height: 60px;
+    background: var(--footer);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 1000;
+    padding: 0 40px;
+}
+
+/* Logo */
+#navbar #section1 {
+    display: flex;
+    align-items: center;
+}
+
+#navbar #logo {
+    background: var(--accent);
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#navbar #logo p {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#navbar #title {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+/* Navigation */
+#navbar #section2 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-left: auto;
+}
+
+#navbar #home,
+#navbar #shop,
+#navbar #cart,
+#navbar #login {
+    display: flex;
+    align-items: center;
+}
+
+#navbar .same {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    margin-left: 5px;
+}
+
+#navbar #home i,
+#navbar #shop i,
+#navbar #cart i,
+#navbar #login i {
+    color: white;
+    font-size: 20px;
+}
+
+#navbar .same:hover {
+    color: var(--accent);
+}
+
+/* Cart */
+#navbar #cart {
+    position: relative;
+}
+
+#navbar #cart_count {
+    position: absolute;
+    top: -8px;
+    left: 8px;
+    width: 15px;
+    height: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 50%;
+    background: var(--accent);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Mobile Menu */
+#navbar #menu_btn {
+    display: none;
+}
+
+@media (max-width: 600px) {
+
+    #navbar #header {
+        padding: 0 10px;
+    }
+
+    #navbar #menu_btn {
+        display: block;
+        font-size: 28px;
+        color: white;
+        background: var(--footer);
+        border: none;
+        margin-left: auto;
+        cursor: pointer;
+    }
+
+    #navbar #section2 {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        margin: 0;
+        padding: 20px 15px;
+        background: var(--footer);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    #navbar #section2.open {
+        display: flex;
+    }
+}

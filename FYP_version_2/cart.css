@@ -1,0 +1,268 @@
+
+:root {
+    --primary: #059669;
+    --accent: #F97316;
+    --bg: #F3FAF7;
+    --card: #FFFFFF;
+    --text: #0F2A22;
+    --footer: #022C22;
+}
+
+/* Universal CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* Page Title */
+.title {
+    text-decoration: none;
+    font-size: 18px;
+    color: var(--text);
+    padding: 10px;
+    background: var(--bg);
+}
+
+#heading h2 {
+    padding: 15px 20px;
+    background: var(--bg);
+}
+
+/* Main Container */
+#container {
+    background: var(--bg);
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 25px 40px;
+}
+
+/* Product Card */
+#card1 {
+    width: 65%;
+    border: 2px solid #D8EDE4;
+    background-color: var(--card);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+/* Product Details */
+#sub_card {
+    display: flex;
+    align-items: center;
+    border: 2px solid #DDF2E9;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Product Image */
+#picture {
+    height: 100px;
+    width: 100px;
+    min-width: 100px;
+    background: #D8EDE4;
+    border-radius: 5px;
+}
+
+#picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Product Information */
+#detail {
+    flex: 1;
+    padding: 10px;
+    min-width: 0;
+}
+
+#product {
+    margin-bottom: 10px;
+}
+
+#price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+#price strong {
+    color: var(--primary);
+    font-size: 20px;
+}
+
+#del {
+    background: var(--accent);
+    color: var(--card);
+    border: none;
+    border-radius: 5px;
+    padding: 7px 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Quantity */
+#qty_box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#qty_box span {
+    font-size: 16px;
+}
+
+#qty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--primary);
+    border-radius: 5px;
+    width: 110px;
+}
+
+#minus,
+#plus,
+#qty_input {
+    border: none;
+    background: var(--card);
+}
+
+#minus,
+#plus {
+    cursor: pointer;
+    padding: 5px;
+}
+
+#qty_input {
+    text-align: center;
+    width: 50px;
+    padding: 5px;
+}
+
+#qty_input::-webkit-outer-spin-button,
+#qty_input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+}
+
+/* Order Summary */
+#card2 {
+    width: 32%;
+    border: 2px solid #D8EDE4;
+    background-color: var(--card);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+#card2 h3 {
+    margin-bottom: 15px;
+}
+
+#summary_price,
+#summary_delivery,
+#summary_total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+    gap: 10px;
+}
+
+#p_txt,
+#d_txt {
+    font-size: 16px;
+}
+
+#p_num,
+#d_num {
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+#summary_delivery {
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--primary);
+}
+
+#t_txt {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#t_num {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+/* Buttons */
+#check,
+#clear {
+    width: 100%;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 5px;
+    padding: 12px;
+    margin-top: 15px;
+}
+
+#check {
+    background-color: var(--primary);
+    color: var(--card);
+    border: 2px solid var(--primary);
+}
+
+#clear {
+    border: 2px solid var(--primary);
+    background-color: var(--card);
+    color: var(--primary);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    #container {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    #card1,
+    #card2 {
+        width: 100%;
+        margin: 0;
+    }
+
+    #sub_card {
+        align-items: flex-start;
+    }
+
+    #picture {
+        width: 75px;
+        height: 75px;
+        min-width: 75px;
+    }
+
+    #price strong {
+        font-size: 16px;
+    }
+
+    #del {
+        margin-left: 0;
+    }
+
+    #qty_box {
+        margin-top: 10px;
+    }
+}

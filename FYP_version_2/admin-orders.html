@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase | Orders Management</title>
+  <link rel="stylesheet" href="admin-orders.css">
+</head>
+<body class="od-body">
+
+  <div class="od-layout">
+
+    <!-- ============ SIDEBAR ============ -->
+    <aside class="od-sidebar">
+
+      <div class="od-brand">
+        <span class="od-logo">S</span>
+        <div>
+          <strong>ShopEase</strong>
+          <small>Admin Panel</small>
+        </div>
+      </div>
+
+      <nav class="od-nav">
+        <a href="admin-dashboard.html"><i></i>Dashboard</a>
+        <a href="admin-orders.html" class="active"><i></i>Orders</a>
+        <a href="admin-products.html"><i></i>Products</a>
+        <a href="admin-customers.html"><i></i>Customers</a>
+        <a href="admin-ratings.html"><i></i>Ratings &amp; Reviews</a>
+        <a href="admin-payments.html"><i></i>Payments</a>
+        <a href="admin-settings.html"><i></i>Settings</a>
+      </nav>
+
+      <div class="od-admin">
+        <span class="od-avatar">A</span>
+        <div>
+          <strong>Admin</strong>
+          <small>admin@shopease.pk</small>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- ============ MAIN AREA ============ -->
+    <main class="od-main">
+
+      <!-- Top bar -->
+      <header class="od-top">
+        <div>
+          <h1>Orders Management</h1>
+          <p>View, verify and update customer orders</p>
+        </div>
+        <div class="od-top-right">
+          <input type="text" id="search" class="od-search" placeholder="Search...">
+          <span class="od-avatar od-avatar-big">A</span>
+        </div>
+      </header>
+
+      <!-- Summary cards -->
+      <section class="od-summary">
+        <div class="od-card od-stat">
+          <small>Total Orders</small>
+          <div class="od-stat-number">1,042</div>
+          <span>+12% this month</span>
+        </div>
+        <div class="od-card od-stat">
+          <small>Revenue</small>
+          <div class="od-stat-number">Rs. 4.8M</div>
+          <span>+8% this month</span>
+        </div>
+        <div class="od-card od-stat">
+          <small>Customers</small>
+          <div class="od-stat-number">684</div>
+          <span>+31 new users</span>
+        </div>
+        <div class="od-card od-stat">
+          <small>Avg. Rating</small>
+          <div class="od-stat-number">4.6 / 5</div>
+          <span>1,284 reviews</span>
+        </div>
+      </section>
+
+      <!-- Orders table -->
+      <section class="od-card od-orders">
+
+        <div class="od-orders-top">
+          <h2>Recent Orders</h2>
+
+          <div class="od-filters">
+            <button class="od-pill active" data-filter="All">All</button>
+            <button class="od-pill" data-filter="Paid">Paid</button>
+            <button class="od-pill" data-filter="Pending">Pending</button>
+            <button class="od-pill" data-filter="Failed">Failed</button>
+            <button class="od-export" id="export-btn">Export CSV</button>
+          </div>
+        </div>
+
+        <div class="od-table-wrap">
+          <table class="od-table">
+            <thead>
+              <tr>
+                <th>ORDER ID</th>
+                <th>CUSTOMER</th>
+                <th>DATE</th>
+                <th>TOTAL</th>
+                <th>PAYMENT (SAFEPAY)</th>
+                <th>STATUS</th>
+                <th>ACTIONS</th>
+              </tr>
+            </thead>
+            <tbody id="orders-body"></tbody>
+          </table>
+        </div>
+
+        <div class="od-table-bottom">
+          <small>Showing 1-9 of 1,042 orders</small>
+          <div class="od-pages">
+            <button>&lt;</button>
+            <button class="active">1</button>
+            <button>2</button>
+            <button>3</button>
+            <button>&gt;</button>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ============ POPUP (View / Update) ============ -->
+  <div class="od-overlay" id="modal" style="display:none">
+    <div class="od-modal">
+      <h3 id="modal-title"></h3>
+      <div id="modal-body"></div>
+      <div class="od-modal-buttons" id="modal-buttons"></div>
+    </div>
+  </div>
+
+  <script src="admin-orders.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail page</title>
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+    <div id="navbar"></div>
+    <div class="title">
+    <span> <a class="title" href="index.html">Home</a> /  USB flash Drive</a> </span>
+    </div>
+
+    <div id="Container">
+        <div id="pictures">
+            <div id="main_picture">
+              <img src="Usb_1.png" alt="USB flash Drive">
+            </div>
+            <div id="Sub_picture">
+                <div id="pictures_1">
+                    <img src="Usb_1.png" alt="USB flash Drive" onclick="show(this)">
+                </div>
+                <div id="pictures_2">
+                    <img src="Usb_2.png" alt="USB flash Drive" onclick="show(this)">
+                </div>
+                <div id="pictures_3">
+                    <img src="Usb_3.png" alt="USB flash Drive" onclick="show(this)">
+                </div>
+            </div>
+        </div>
+
+        <div id="detail">
+            <h1> USB flash Drive</h1>
+                <div id="Rating">
+                    <span id="Stars">★★★★★☆ </span>
+                    <span id="num">5.4 (Ratings)</span>
+                    <button id="btn1">In Stock</button>
+                </div>
+                <div id="Price">
+                    <strong>Rs. 2,000</strong>
+                    <del>Rs.4,500</del>
+                    <button id="btn2">60% OFF </button>
+                </div>
+    
+                    <p id="des">High-speed USB flash drive with reliable data storage, fast transfer speeds, 
+                        compact portable design and durable metal casing. 
+                        Includes plug-and-play support and universal compatibility.
+                    </p>
+
+                <div id="Box">
+                 <span id="qty_title">Quantity: </span>
+                 <div id="quantity">
+                    <button id="minus" onclick="minus()">-</button>
+                    <input type="number"  value="1" id="qty">
+                    <button id="plus" onclick="plus()" >+</button>
+                 </div>
+                </div>
+                 <div id="buttons">
+                    <button id="cart_btn" data-id="usb">Add to cart</button>
+                    <button id="buy">Buy Now</button>
+                 </div>
+                 <div id="card">
+                    <p><span class="tick">✓</span> Free delivery on orders above Rs. 5,000</p>
+                    <p><span class="tick">✓</span> 7-day easy returns & exchange</p>
+                    <p><span class="tick">✓</span> Secure payment via Safepay</p>
+                 </div>
+        </div>
+
+    </div>
+
+    <div id="footer"></div>
+
+<script src="cart.js"></script>
+<script src="product.js"></script>
+<script src="navbar.js"></script>
+<script src="footer.js"></script>
+
+</body>
+</html>
+
+
